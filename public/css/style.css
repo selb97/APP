@@ -28,8 +28,8 @@ body, html {
 
 /* ==============================
   ============================== */
-p.header {
-  font-size: large;
+.navbar-text {
+  font-size: x-large;
   font-family: "Montserrat", sans-serif;
   font-weight: 700;
   color: #F7F5F2;
@@ -79,43 +79,6 @@ p.header {
   ============================== */
 /* ==============================
   ============================== */
-header {
-  min-width: 100%;
-  min-height: 8.09vh; /*  8.09 = 5 x 1.618 (Golden ratio)    */
-  min-height: 8.09svh;
-  background-color: #1F3B5A;
-}
-
-header .wrapper {
-  width: 83.82svw;
-  min-height: 8.09vh; /*  8.09 = 5 x 1.618 (Golden ratio)   */
-  min-height: 8.09svh;
-  margin: auto;
-  background: transparent;
-}
-
-header .wrapper .button {
-  min-height: 8.09svh;
-  width: 16.18svh;
-  background: transparent;
-  display: grid;
-  place-items: center;
-  float: left;
-  padding: 0 1rem;
-  font-size: 1rem;
-  cursor: pointer;
-  transition: color 0.2s ease, border-color 0.2s ease;
-}
-
-header .wrapper .button:hover {
-  background-color: #F7F5F2;
-  border-color: #F7F5F2;
-}
-
-header .wrapper .button:hover > p.header {
-  color: #F2B705;
-}
-
 /* ==============================
   0. Imports
   ============================== */
@@ -137,6 +100,57 @@ header .wrapper .button:hover > p.header {
   ============================== */
 /* ==============================
   ============================== */
+.navbar {
+  min-width: 100%;
+  min-height: 8.09vh; /*  8.09 = 5 x 1.618 (Golden ratio)    */
+  min-height: 8.09svh;
+  background-color: #1F3B5A;
+}
+
+.navbar .wrapper {
+  width: 83.82svw;
+  min-height: 8.09vh; /*  8.09 = 5 x 1.618 (Golden ratio)   */
+  min-height: 8.09svh;
+  margin: auto;
+  background: transparent;
+}
+
+.navbar .wrapper .button {
+  min-height: 8.09svh;
+  width: 16.18svh;
+  background: transparent;
+  display: grid;
+  place-items: center;
+  float: left;
+  padding: 0 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.navbar .wrapper .button:hover {
+  background-color: #F7F5F2;
+  border-color: #F7F5F2;
+}
+
+.navbar .wrapper .button:hover > .navbar-text {
+  color: #F2B705;
+}
+
+/* ==============================
+  0. Imports
+  ============================== */
+/* ==============================
+  ============================== */
+.name-list {
+  color: #152536;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+}
+
 /* ==============================
    6. Pages (page-specific styles)
    ============================== */

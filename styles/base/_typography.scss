@@ -18,8 +18,8 @@
   ============================== */
 
 
-p.header {
-    font-size: large;
+.navbar-text {
+    font-size: x-large;
     font-family: 'Montserrat', sans-serif;
     font-weight: 700; 
     color: map.get($text-color, light);
