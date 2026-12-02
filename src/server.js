@@ -1,5 +1,6 @@
 const express = require('express');
 const path = require('path');
+const helmet = require('helmet');
 
 
 
@@ -10,6 +11,12 @@ const IP_ADDR = '0.0.0.0';
 
 // --- Setup 
 const app = express();
+app.set('trust proxy', 1);                 
+app.use(helmet({                           
+    contentSecurityPolicy: {               // Fjern når secure: true
+        directives: { upgradeInsecureRequests: null },
+    },
+}));
 
 // --- EJS templates live in /views
 app.set('view engine', 'ejs');
@@ -39,5 +46,6 @@ app.get('/session-test', (req, res) => {
 app.listen(PORT, IP_ADDR, () => {
   console.log('Server is running on port 3000')
 });
+
 
 
