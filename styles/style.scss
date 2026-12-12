@@ -1,15 +1,4 @@
-   /* ==============================
-      0. Imports
-      ============================== */
-   @use "sass:map";
-   
-   /* ==============================
-      1. Abstracts (global settings)
-      ============================== */
 
-   @use "./abstracts/functions";
-   @use "./abstracts/index";
-   @use "./abstracts/variables";
 
    /* ==============================
       2. Vendors (third-party overrides)
@@ -19,22 +8,19 @@
       3. Base styles
       ============================== */
 
-   @use "./base/base";
-   @use "./base/typography";
+   @use "./base";
 
    /* ==============================
       4. Layout (page structure)
       ============================== */
-
-   @use "./layout/header";
-   @use "./layout/wrapper";
+  @use "./layout";
 
    /* ==============================
       5. Components (UI modules)
       ============================== */
-   
-   @use "./components/navbar";
-   @use "./components/named-list";
+
+   @use "./components";
+
 
    /* ==============================
       6. Pages (page-specific styles)
