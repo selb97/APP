@@ -2,6 +2,7 @@ const express = require('express');
 const path = require('path');
 const helmet = require('helmet');
 
+const usersRouter = require('./features/users/routes');
 
 
 // --- CONSTANTS
@@ -11,6 +12,7 @@ const IP_ADDR = '0.0.0.0';
 
 // --- Setup 
 const app = express();
+
 app.set('trust proxy', 1);                 
 app.use(helmet({                           
     contentSecurityPolicy: {               // Fjern når secure: true
@@ -32,7 +34,13 @@ require('./test.js');
 
 
 
-// --- Routes 
+// --- Routes
+
+app.use(usersRouter);
+
+
+
+
 app.get('/', (req, res) => {
   res.render('index');
 });
